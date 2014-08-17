@@ -14,4 +14,4 @@ This page contains information about the Mu.
 
 [Tutorials & HOWTOs]()
 
-[Documentation]()
+[Documentation](https://github.com/Harinlen/Mu/wiki/Documentation)
