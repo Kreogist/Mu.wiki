@@ -4,4 +4,4 @@ Everyone is welcome to add links to tutorials, HOWTOs, cheat sheets, etc that ma
 
 ## Modules
 
-[Music Plugin]()
+[Music Plugin](https://github.com/Harinlen/Mu/wiki/Music-Plugin)
