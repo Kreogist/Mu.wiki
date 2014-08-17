@@ -14,5 +14,5 @@ Here is the structure of FLAC's metadata:
 								6: PICTURE
 								7-126 : Reserved
 								127: Invalid
-	24				Length		The length of metadata, exclude the header.
-	??				Data		The data of metadata.
+	24			Length			The length of metadata, exclude the header.
+	??			Data			The data of metadata.
