@@ -25,7 +25,7 @@ The type 4(Vorbis Comment), 5(Cue Sheet), and 6(Picture) is important for us to 
 
 ## Vorbis Commit
 
-Here is a sample of FLAC header:
+Here is a sample of Vorbis Commit metadata block's data:
 
 	Offset      0  1  2  3  4  5  6  7   8  9  A  B  C  D  E  F
 	00000020                                              0B 00                   
