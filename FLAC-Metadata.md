@@ -1,6 +1,6 @@
 Here is the structure of FLAC's metadata:
 
-	Length(bit)	Name				Description
+	Size(bit)	Name				Description
 	32		File Header 'fLaC'		Four fixed bytes: 66 4C 61 43
 			Metadata Block
 				Header
