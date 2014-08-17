@@ -4,7 +4,7 @@ Here is the structure of FLAC's metadata:
 	32		File Header 		Four fixed bytes: 0x66 0x4C 0x61 0x43 (fLaC)
 			Metadata Block
 				Header
-	1				Last flag	If this block is the last block, it's 1, else 0.
+	1				Last flag	1: Last Block, 0: Not last block.
 	7				Block type	0: STREAMINFO
 								1: PADDING
 								2: APPLICATION
