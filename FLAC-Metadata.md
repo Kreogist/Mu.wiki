@@ -56,3 +56,47 @@ There's a string like 'Lavf53.24.0' at the begin, should jump over. It's a 4-byt
 Then all the data is in the following structure, it's a Pascal-style string:
 
 	4-bytes length + text data in UTF-8
+
+## Picture
+
+The structure of picture frame is simple:
+
+	Offset      0  1  2  3  4  5  6  7   8  9  A  B  C  D  E  F
+	00000170      06 02 D9 25 00 00 00  03 00 00 00 0A 69 6D 61      ?        ima
+	00000180   67 65 2F 6A 70 65 67 00  00 00 00 00 00 01 F4 00   ge/jpeg       ?
+	00000190   00 01 F4 00 00 00 18 00  00 00 00 00 02 D8 FB FF     ?         佧
+	000001A0   D8 FF E0 00 10 4A 46 49  46 (Binary Data)          ?? JFIF
+
+Picture metadata block start with 4-bytes type. In the sample is 00 00 00 03(0x00000175~0x00000178).
+
+Here is a list of the image type index, it's the same as ID3v2:
+
+	0 - Other
+	1 - 32x32 pixels 'file icon' (PNG only)
+	2 - Other file icon
+	3 - Cover (front)
+	4 - Cover (back)
+	5 - Leaflet page
+	6 - Media (e.g. label side of CD)
+	7 - Lead artist/lead performer/soloist
+	8 - Artist/performer
+	9 - Conductor
+	10 - Band/Orchestra
+	11 - Composer
+	12 - Lyricist/text writer
+	13 - Recording Location
+	14 - During recording
+	15 - During performance
+	16 - Movie/video screen capture
+	17 - A bright coloured fish
+	18 - Illustration
+	19 - Band/artist logotype
+	20 - Publisher/Studio logotype
+
+Following a 4-bytes length mime type discription string size. In the example, the MIME-Type is 'image/jpeg'.
+
+Then is a 4-bytes length description size. In the sample it's empty, so it's 0.
+
+Then follows these 4-bytes data: width, height, depth, index color num.
+
+After that, it's 4-bytes image data size and image binary data.
