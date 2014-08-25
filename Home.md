@@ -6,7 +6,7 @@ This page contains information about the Mu.
 
 ### Nerve Info
 
-[Development status]()
+[Development status](https://github.com/Kreogist/Mu/wiki/Development-status)
 
 ***
 
