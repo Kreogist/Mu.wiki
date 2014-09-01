@@ -46,3 +46,25 @@ The syntax of CUE sheet is simple:
     Command + Parameters
 
 Each line starts with a command, it must be a uppercase-letter-word, like TITLE, TRACK and REM. And all the left texts are the parameters of this command.
+
+## Commands Syntax
+
+You can find the standard explainations on the Wikipedia page above. We add the most usable commands here and some comment-commands that have been wild used.
+
+### Essential commands
+
+* FILE
+* TRACK
+* INDEX
+
+### CD-Text and other metadata commands
+
+* REM
+* TITLE
+* PERFORMER
+* SONGWRITER
+
+### REM comments command
+
+* GENRE
+* DATE
