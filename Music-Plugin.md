@@ -3,3 +3,7 @@ This page contains all the information which is important for you to add, modify
 ## Tags
 
 [FLAC Metadata](https://github.com/Harinlen/Mu/wiki/FLAC-Metadata)
+
+## Track Lists
+
+[CUE sheet]()
