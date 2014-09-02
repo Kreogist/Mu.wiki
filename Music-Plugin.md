@@ -6,4 +6,8 @@ This page contains all the information which is important for you to add, modify
 
 ## Track Lists
 
-[CUE sheet]()
+[CUE sheet](https://github.com/Kreogist/Mu/wiki/CUE-sheet)
+
+## Parsers
+
+[FFMpeg]()
