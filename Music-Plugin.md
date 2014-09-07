@@ -3,6 +3,7 @@ This page contains all the information which is important for you to add, modify
 ## Tags
 
 [FLAC Metadata](https://github.com/Harinlen/Mu/wiki/FLAC-Metadata)
+[ID3v1 Metadata](https://github.com/Harinlen/Mu/wiki/ID3v1-Metadata)
 
 ## Track Lists
 
