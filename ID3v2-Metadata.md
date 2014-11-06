@@ -6,7 +6,7 @@ ID3v2 has three major version: ID3v2.2 or lower, ID3v2.3 and ID3v2.4. The latest
 
 ### ID3v2.00
 
-This is the very beginning version of ID3v2. You can find the official document [here](http://id3.org/id3v2-00) for id3.org. The tag is placed at the head of the file. It starts with a 10-byte header. Follows several id3v2.00 frames.
+This is the very beginning version of ID3v2. You can find the official document [here](http://id3.org/id3v2-00) from id3.org. The tag is placed at the head of the file. It starts with a 10-byte header. Follows several id3v2.00 frames.
 
 * Header
 
@@ -43,14 +43,17 @@ For text frame, it always starts with one byte text encoding identifier.
 
 Here are these encoding bytes meaning (From ID3v2.4 but it is ID3v2.00 and ID3v2.3 compatible, ID3v2.3 and lower don't have definition for UTF-8):
 
-     0 = ISO 8859-1
-     1 = UTF-16 BE/LE
-     2 = UTF-16
-     3 = UTF-8
+     $00   ISO-8859-1 [ISO-8859-1]. Terminated with $00.
+     $01   UTF-16 [UTF-16] encoded Unicode [UNICODE] with BOM. All
+           strings in the same frame SHALL have the same byteorder.
+           Terminated with $00 00.
+     $02   UTF-16BE [UTF-16] encoded Unicode [UNICODE] without BOM.
+           Terminated with $00 00.
+     $03   UTF-8 [UTF-8] encoded Unicode [UNICODE]. Terminated with $00.
 
 ### ID3v2.3
 
-This is the version which you can be find almost everywhere on the Internet. You can find the official document [here](http://id3.org/id3v2.3.0) for id3.org. It starts with a standard ID3v2 header, follows serval ID3v2.3 style frames.
+This is the version which you can be find almost everywhere on the Internet. You can find the official document [here](http://id3.org/id3v2.3.0) from id3.org. It starts with a standard ID3v2 header, follows serval ID3v2.3 style frames.
 
 * ID3v2.3 style frame
 
@@ -74,4 +77,14 @@ This is the latest version you can find on the official site. You can find these
 
 It starts with a standard ID3v2 header, follows serval ID3v2.4 style frames, and a probably exist footer.
 
-    
+* ID3v2.4 style frame
+
+It has the same struct as ID3v2.3, but it has a different way to calculate the frame size. To calculate a ID3v2.4 frame's size, we use these codes in Mu:
+
+    return (((quint32)rawTagData[0]<<21)&0b00001111111000000000000000000000)+
+           (((quint32)rawTagData[1]<<14)&0b00000000000111111100000000000000)+
+           (((quint32)rawTagData[2]<<7 )&0b00000000000000000011111110000000)+
+           ( (quint32)rawTagData[3]     &0b00000000000000000000000001111111);
+
+It's the same way as calculating the total size of the tag. I think this can avoid a frame's size is larger than the total tag.
+
