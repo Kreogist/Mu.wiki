@@ -11,6 +11,7 @@ This is the very beginning version of ID3v2. You can find the official document 
 * Header
 
 The header starts with a 3-byte identifier, follows 2-byte version, 2-byte flags and 4-byte tag content size.
+
      ID3/file identifier      "ID3"
      ID3 version              $02 00
      ID3 flags                %xx000000
@@ -19,15 +20,20 @@ The header starts with a 3-byte identifier, follows 2-byte version, 2-byte flags
 * ID3v2.00 style frame
 
 The frame of ID3v2.00 starts with 3-byte information identifier, like "TT2" for title, "TRK" for track number, follows 3-byte frame content size.
+
      Frame identifier        "TT2"
      Frame size              $xx xx xx
      Data                    $xx xx xx ...
+
 For text frame, it always starts with one byte text encoding identifier. 
+
      Frame identifier        "TT2"
      Frame size              $xx xx xx
      Text encoding           $xx
      Information             <textstring>
+
 Here are these encoding bytes meaning (From ID3v2.4 but it is ID3v2.00 and ID3v2.3 compatible, ID3v2.3 and lower don't have definition for UTF-8):
+
      0 = ISO 8859-1
      1 = UTF-16 BE/LE
      2 = UTF-16
