@@ -70,8 +70,8 @@ To calculate a ID3v2.3 style frame size, in Mu we used the following code:
 
 ### ID3v2.4
 
-This is the latest version you can find on the official site. You can find these official documents on id3.org: [id3v2.4.0-changes](http://id3.org/id3v2.4.0-changes), [id3v2.4.0-frames](http://id3.org/id3v2.4.0-frames) and [id3v2.4.0-structure](http://id3.org/id3v2.4.0-structure).
+This is the latest version you can find on the official site. You can find these official documents on id3.org: [id3v2.4.0-changes](http://id3.org/id3v2.4.0-changes), [id3v2.4.0-frames](http://id3.org/id3v2.4.0-frames) and [id3v2.4.0-structure](http://id3.org/id3v2.4.0-structure). It may contains a footer, but I don't know if it has any uses.
 
-It starts with a standard ID3v2 header, follows serval ID3v2.3 style frames.
+It starts with a standard ID3v2 header, follows serval ID3v2.4 style frames, and a probably exist footer.
 
     
