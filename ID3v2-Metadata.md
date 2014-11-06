@@ -51,6 +51,8 @@ Here are these encoding bytes meaning (From ID3v2.4 but it is ID3v2.00 and ID3v2
            Terminated with $00 00.
      $03   UTF-8 [UTF-8] encoded Unicode [UNICODE]. Terminated with $00.
 
+It should be pointed out here that many player writes ID3v2's frame using $00 for text encoding bytes, but its REAL meaning is using the default codec on that operating system. On Simplified Chinese Windows it use GB-codec, on English Windows it may use ISO-8859-1, on Linux it may use UTF-8. So this is a huge problem.
+
 ### ID3v2.3
 
 This is the version which you can be find almost everywhere on the Internet. You can find the official document [here](http://id3.org/id3v2.3.0) from id3.org. It starts with a standard ID3v2 header, follows serval ID3v2.3 style frames.
