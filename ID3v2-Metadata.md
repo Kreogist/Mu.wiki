@@ -1,8 +1,8 @@
 The introduction of ID3v2 is here present on [id3.org](http://id3.org/ID3v2Easy).
 
-## Structure
+ID3v2 has three major version: ID3v2.2 or lower, ID3v2.3 and ID3v2.4. The latest version of ID3v2 is ID3v2.4. But most of the code we can find is ID3v2.3, and it's useless. So we write our own ID3v2 tag reader.
 
-ID3v2 has three major version: ID3v2.2 or lower, ID3v2.3 and ID3v2.4. The latest version of ID3v2 is ID3v2.4. But most of the code we can find is ID3v2.3, and it's useless.
+## Structure
 
 ### ID3v2.00
 
