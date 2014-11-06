@@ -8,7 +8,7 @@ ID3v2 has three major version: ID3v2.2 or lower, ID3v2.3 and ID3v2.4. The latest
 
 This is the very beginning version of ID3v2. You can find the official document [here](http://id3.org/id3v2-00) for id3.org. The tag is placed at the head of the file. It starts with a 10-byte header. Follows several frames.
 
-* Header.
+* Header
 
 The header starts with a 3-byte identifier, follows 2-byte version, 2-byte flags and 4-byte tag content size.
      ID3/file identifier      "ID3"
@@ -28,7 +28,7 @@ For text frame, it always starts with one byte text encoding identifier.
      Text encoding           $xx
      Information             <textstring>
 Here are these encoding bytes meaning (From ID3v2.4 but it is ID3v2.00 and ID3v2.3 compatible, ID3v2.3 and lower don't have definition for UTF-8):
-* 0 = ISO 8859-1
-* 1 = UTF-16 BE/LE
-* 2 = UTF-16
-* 3 = UTF-8
+     0 = ISO 8859-1
+     1 = UTF-16 BE/LE
+     2 = UTF-16
+     3 = UTF-8
