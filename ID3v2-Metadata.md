@@ -88,3 +88,28 @@ It has the same struct as ID3v2.3, but it has a different way to calculate the f
 
 It's the same way as calculating the total size of the tag. I think this can avoid a frame's size is larger than the total tag.
 
+## Picture
+
+The images are stored in PIC or APIC frame.
+
+* APIC frame.
+
+In ID3v2.3 or later, it provides APIC frame. The structure of APIC's data is:
+
+     Text encoding      $xx
+     MIME type          <text string> $00
+     Picture type       $xx
+     Description        <text string according to encoding> $00 (00)
+     Picture data       <binary data>
+
+If you are confused with the (00) at the end of description, see the encoding part at ID3v2.00 in this page.
+
+* PIC frame.
+
+This is the original image frame provides from ID3v2.00. And the data's structure is much more simple:
+
+     Text encoding      $xx
+     Image format       $xx xx xx
+     Picture type       $xx
+     Description        <textstring> $00 (00)
+     Picture data       <binary data>
