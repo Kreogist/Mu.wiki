@@ -9,6 +9,7 @@ ID3v2 has three major version: ID3v2.2 or lower, ID3v2.3 and ID3v2.4. The latest
 This is the very beginning version of ID3v2. You can find the official document [here](http://id3.org/id3v2-00) for id3.org. The tag is placed at the head of the file. It starts with a 10-byte header. Follows several frames.
 
 * Header.
+
 The header starts with a 3-byte identifier, follows 2-byte version, 2-byte flags and 4-byte tag content size.
      ID3/file identifier      "ID3"
      ID3 version              $02 00
@@ -16,6 +17,7 @@ The header starts with a 3-byte identifier, follows 2-byte version, 2-byte flags
      ID3 size             4 * %0xxxxxxx
 
 * ID3v2.00 style frame
+
 The frame of ID3v2.00 starts with 3-byte information identifier, like "TT2" for title, "TRK" for track number, follows 3-byte frame content size.
      Frame identifier        "TT2"
      Frame size              $xx xx xx
