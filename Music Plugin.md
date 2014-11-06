@@ -6,6 +6,8 @@ This page contains all the information which is important for you to add, modify
 
 [ID3v1 Metadata](https://github.com/Harinlen/Mu/wiki/ID3v1-Metadata)
 
+[ID3v2 Metadata](https://github.com/Kreogist/Mu/wiki/ID3v2-Metadata)
+
 ## Track Lists
 
 [CUE sheet](https://github.com/Kreogist/Mu/wiki/CUE-sheet)
