@@ -1,16 +1,16 @@
-# Welcome to Mu Wiki
+# Welcome to μ Wiki
 
-This page contains information about the Mu.
+This page contains information about the μ.
 
-**This wiki is not for random discussion of [Mu (Project Nerve)](), nor for asking questions. It is here to provide information. If you have questions, please use the mailling list. Do not add questions to these pages! kreogistdevteam@126.com is a place for questions about Nerve.**
+**This wiki is not for random discussion of [μ (Project Nerve)](), nor for asking questions. It is here to provide information. If you have questions, please use the mailling list. Do not add questions to these pages! kreogistdevteam@126.com is a place for questions about μ.**
 
-### Nerve Info
+### μ Info
 
 [Development status](https://github.com/Kreogist/Mu/wiki/Development-status)
 
 ***
 
-### Getting Started with Nerve Development
+### Getting Started with μ Development
 
 [Tutorials & HOWTOs]()
 
