@@ -4,3 +4,6 @@ There're many great features we would like to add. Those features are very commo
 
 * [Mu 0.1 release](https://github.com/Kreogist/Mu/wiki/Mu-0.1-release)
 * [Mu 0.2 release](https://github.com/Kreogist/Mu/wiki/Mu-0.2-release)
+* [Mu 0.3 release](https://github.com/Kreogist/Mu/wiki/Mu-0.3-release)
+* [Mu 0.4 release](https://github.com/Kreogist/Mu/wiki/Mu-0.4-release)
+* [Mu 0.5 release](https://github.com/Kreogist/Mu/wiki/Mu-0.5-release)

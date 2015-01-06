@@ -1,12 +1,12 @@
 ## Mu 0.2 release plan ##
 
 	Phase              Original plan  Updated plan   Realized
-	Feature Freeze     
-	Alpha Release      
-	Beta Release
-	Stable Release
-	Release Candidate
-	Final Release
+	Feature Freeze     ---            ---            ---
+	Alpha Release      ---            ---            ---
+	Beta Release       ---            ---            ---
+	Stable Release     ---            ---            ---
+	Release Candidate  ---            ---            ---
+	Final Release      ---            ---            ---
 	
 ## New Features: ##
 
