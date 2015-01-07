@@ -22,7 +22,7 @@ Include FFMpeg's headers, here we used extern to add FFMpeg header files:
 Before you used FFMpeg, you should initialize all the muxers, demuxers and protocols of FFMpeg by using `av_register_all()`. Simply call this function and it will automatically done everything.
 
 ## Open a file from FFMpeg
-First, generate a `AVFormatContext` pointer to `NULL` and a `AVCodecContext` pointer to `NULL`. Use the `avformat_open_input` function to read the content of a media file to the `AVFormatContext`.
+First, generate a `AVFormatContext` pointer to `NULL`. Use the `avformat_open_input` function to read the content of a media file to the `AVFormatContext`.
 
     avformat_open_input(&formatContext,
                         QDir::toNativeSeparators(filePath).toLocal8Bit().data(),
@@ -31,7 +31,7 @@ First, generate a `AVFormatContext` pointer to `NULL` and a `AVCodecContext` poi
 
 If the function return 0, means open failed.
 
-## Get the audio details
+## Find the codec of the audio stream
 Check if there's any audio stream in the file. Use `avformat_find_stream_info()` function to check if there's any streams. And in the `AVFormatContext`, the `streams`(type `AVStream **`) record all the information of the media stream.
 
 The `AVStream` structure records the codec which the current stream used in the `codec`(type `AVCodecContext *`) member. And the `AVCodecContext` structure records the type of the codec via calling `codec_type`. If the `codec_type` is AVMEDIA_TYPE_AUDIO, this stream is an audio stream.
@@ -54,3 +54,22 @@ The following code shows a simple way to find the first audio stream of a media 
             break;
         }
     }
+
+Now you can get the audio stream codec context(`formatContext->streams[audioStream]->codec`). To decode the stream, we need a decoder. FFMpeg provides various decoder, you can find a decoder via `AVCodecID`. It's recorded in the `AVCodecContext` by calling `codec_id`. Use `avcodec_open2` to open the codec context via the audio codec.
+
+    //Get the audio codec context.
+    AVCodecContext *codecContext=formatContext->streams[audioStream]->codec;
+    //Check is there a codec can we used.
+    if(codecContext==NULL)
+    {
+        return false;
+    }
+    //Find the codec via the codec context.
+    AVCodec *codec=avcodec_find_decoder(codecContext->codec_id);
+    //Open the codec context using the codec.
+    if(avcodec_open2(codecContext, codec, NULL)<0)
+    {
+        return false;
+    }
+
+## Get the properties
