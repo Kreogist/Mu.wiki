@@ -14,7 +14,7 @@ Here are the base classes :
 * KNMusicSoloMenuBase
 
 ### Backends
-* KNMusicBackend
+* [KNMusicBackend](https://github.com/Kreogist/Mu/wiki/KNMusicBackend)
 * KNMusicLibraryBase
 * KNMusicNowPlayingBase
 * KNMusicPlaylistManagerBase
