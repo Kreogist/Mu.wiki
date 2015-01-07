@@ -3,7 +3,11 @@ The introduction of FFMpeg is here present in [Wikipedia](http://en.wikipedia.or
 This documentation is going to show you how to use FFMpeg to get the property information about a music.
 
 ## Add FFMpeg to your project.
-Here we used extern to add FFMpeg headers:
+First, add FFMpeg libraries to your projects:
+
+    LIBS += -lavformat -lavcodec -lavutil
+
+Include FFMpeg's headers, here we used extern to add FFMpeg header files:
 
     extern "C"
     {
@@ -11,3 +15,5 @@ Here we used extern to add FFMpeg headers:
     #include <libavutil/avutil.h>
     #include <libavformat/avformat.h>
     }
+
+Before you used FFMpeg, you should initialize all the muxers, demuxers and protocols of FFMpeg by using `av_register_all()`.
