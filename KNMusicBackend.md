@@ -1,8 +1,9 @@
 KNMusicBackend provides the music playing ports for KNMusicDetailTooltipBase and KNMusicHeaderPlayerBase.
 
 ### Public Functions
-
 * bool available();
+Returns if the backend can be load successfully. 
+
 * void loadMusic(const QString &filePath);
 * qint64 duration() const;
 * qint64 position() const;
