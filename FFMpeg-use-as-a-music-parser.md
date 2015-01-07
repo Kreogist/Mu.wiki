@@ -73,3 +73,22 @@ Now you can get the audio stream codec context(`formatContext->streams[audioStre
     }
 
 ## Get the properties
+* Duration
+You can find the duration in `formatContext->duration`, but the time is provided in AV_TIME_BASE fractional seconds. To change it to millisecond, use the following code:
+
+    formatContext->duration/(AV_TIME_BASE/1000);
+
+* Sampling Rate
+
+    codecContext->sample_rate
+
+* Bit Rate
+You should calculate this rate yourself. The meaning of bit rate is how many bits information can be output in one second. So this is very simple:
+
+    (double)file_size/duration*8+0.5
+
+## Close the file
+Close the file after use.
+
+    //Close the file.
+    avformat_close_input(&formatContext);
