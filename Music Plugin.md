@@ -14,4 +14,4 @@ This page contains all the information which is important for you to add, modify
 
 ## Parsers
 
-[FFMpeg]()
+[FFMpeg](https://github.com/Kreogist/Mu/wiki/FFMpeg-use-as-a-music-parser)
