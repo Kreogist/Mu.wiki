@@ -81,6 +81,7 @@ You can find the duration in `formatContext->duration`, but the time is provided
 
 * Sampling Rate
 
+The sampling rate is recorded in `AVCodecContext`.
 
     codecContext->sample_rate
 
