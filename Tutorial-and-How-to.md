@@ -1,0 +1,17 @@
+We are constantly looking for new developers who are willing to donate their time to advance μ.
+
+Everyone is welcome to add links to tutorials, HOWTOs, cheat sheets, etc that may be floating around the net.
+
+# Basics: Contributing to μ in 7 easy steps
+
+1. All the bugs can be submitted online in Github issues, or send an E-mail to <kreogistdevteam@126.com>. Usually the team will reply in 3-5 days. If they don't, insist. If there is still no reply, or you want to make a direct contribution to μ, **you can continue with the next steps**.
+2. Accessing the sources, you have to use `git` to access the source code. There're two `git` repositories currently.
+    * Github
+    * Git@OSC
+3. Building μ
+4. Debugging μ
+5. Formatting code for μ
+6. Submitting patches
+7. Committing patches
+
+# Tutorials, HOWTOs
