@@ -11,7 +11,7 @@ In the official `mu` releases, we are using the binary compiled version from Zer
 
 After download those files, you need to ensure that Qt could find those library. Extract the 'Dev' and 'Shared' zipped files to a single folder. At that folder, it should contains directories like 'bin' and 'include'. One way to ensure that Qt could find the files is to copy all these folders to the Qt's directory. Suppose you installed Qt 5.7 MinGW version at `D:\Qt\`, then copy all these directories ('bin', 'include', etc.) to `D:\Qt\5.7\MinGW\`. At that folder, you should see 'bin' and 'include' directories as well. After this operation, all the FFMpeg files should be found by Qt.
 
-### Bass
+## Bass
 (Under construction)
 
 # Mac OS X
