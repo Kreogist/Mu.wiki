@@ -5,7 +5,7 @@ To compile `mu`, it is quite different under different operating system.
 We suggest you to compile `mu` using the official MSVC version Qt 5 releases for 64-bit Windows, and MinGW version Qt 5 releases for 32-bit Windows. You can downloaded the latest open source Qt 5 versions from its ![official site](https://www.qt.io/download-open-source/).
 
 ## FFMpeg
-With the default configuration, it needs FFMpeg library for media file analysis. To get FFMpeg source code (GPLv3 License version), you can get it from its ![homepage](http://ffmpeg.org). To get the binary compiled version of FFMpeg, you can get it from ![Zeranoe](https://ffmpeg.zeranoe.com/builds/).
+With the default configuration, it needs FFMpeg library for media file analysis. To get FFMpeg source code (GPLv3 License version), you can get it from its [homepage](http://ffmpeg.org). To get the binary compiled version of FFMpeg, you can get it from [Zeranoe](https://ffmpeg.zeranoe.com/builds/).
 
 In the official `mu` releases, we are using the binary compiled version from Zeranoe. You need the 'Shared' and 'Dev' version of FFMpeg for the correct version of your compiler. If you are using MinGW version Qt release, you need to choose 32-bit version. If you are using MSVC version Qt release, you will need the 64-bit version.
 
