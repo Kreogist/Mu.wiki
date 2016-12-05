@@ -4,14 +4,17 @@ To compile `mu`, it is quite different under different operating system.
 ## Install Qt 5
 We suggest you to compile `mu` using the official MSVC version Qt 5 releases for 64-bit Windows, and MinGW version Qt 5 releases for 32-bit Windows. You can downloaded the latest open source Qt 5 versions from its [official site](https://www.qt.io/download-open-source/).
 
-## Configure FFMpeg library
+## Install FFMpeg library
 With the default configuration, it needs `FFMpeg` library for media file analysis. To get `FFMpeg` source code (GPLv3 License version), you can get it from its [homepage](http://ffmpeg.org). To get the binary compiled version of FFMpeg, you can get it from [Zeranoe](https://ffmpeg.zeranoe.com/builds/).
 
 In the official `mu` releases, we are using the binary compiled version from Zeranoe. You need the 'Shared' and 'Dev' version of FFMpeg for the correct version of your compiler. If you are using MinGW version Qt release, you need to choose 32-bit version. If you are using MSVC version Qt release, you will need the 64-bit version.
 
 After download those files, you need to ensure that Qt could find those library. Extract the 'Dev' and 'Shared' zipped files to a single folder. At that folder, it should contains directories like 'bin' and 'include'. One way to ensure that Qt could find the files is to copy all these folders to the Qt's directory. Suppose you installed Qt 5.7 MinGW version at `D:\Qt\`, then copy all these directories ('bin', 'include', etc.) to `D:\Qt\5.7\MinGW\`. At that folder, you should see 'bin' and 'include' directories as well. After this operation, all the FFMpeg files should be found by Qt.
 
-## Configure Bass library
+## Install Bass library
+(Under construction)
+
+## Compile Mu
 (Under construction)
 
 # Mac OS X
@@ -26,6 +29,30 @@ Also, you need XCode for its command line tools. To install XCode, you have to i
 To install Command Line Tools, we provide two ways here:
 
   1. Launch terminal, execute `xcode-select --install`. Click `install`, and follow the wizard, then it will help you install the right version of the Command Line Tools.
-  2.
+
+  2. Access [Apple Developer](https://developer.apple.com/). Click the `Account` tab at the banner. Use your Apple ID to log in. Click `Download` at the left bar, it will bring you to a new page with the latest beta version of XCode and the latest official release of XCode. At the bottom of the page, click the link called 'See More Downloads'. There you can find the history version of XCode and Command Line Tools. Install the correct version for your Mac OS X.
+
+## Install Homebrew
+If you want to manage the libraries using Homebrew, you need to install it. If you want to manage all the libraries manually, you can skip this part.
+
+Follow the instruction at the [homepage](http://brew.sh/) of Homebrew, you can install the Homebrew easily. It could be quite slow in China for the public known reason.
+
+If you already installed Homebrew, you may need to launch `brew update` and `brew upgrade` for updating all the packages to the latest version.
+
+## Install the FFMpeg library
+You can compile and install the FFMpeg manually by download and following the instructions in the source code of FFMpeg from its [official website](http://ffmpeg.org).
+
+Or you can use Homebrew to install the FFMpeg library. Launch the terminal and execute:
+
+    brew install ffmpeg
+
+Homebrew will install FFMpeg or update FFMpeg if you installed it before. We suggest you to use the latest version of FFMpeg library.
+
+## Install Bass
+(Under Construction)
+
+## Compile Mu
+(Under construction)
 
 # Linux
+(Under construction)
