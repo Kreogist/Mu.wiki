@@ -23,6 +23,8 @@ With the default configuration, it needs `FFMpeg` library for media file analysi
 ## Install Qt 5
 First, you need to install the Qt 5. It is quite the same as Windows version. First, you need to download the Qt 5 official release from its [official site](https://www.qt.io/download-open-source/). This version is the GPL and LGPL open source version. You can download the other version for your own needs.
 
+The official release is compiled by Qt for macOS on OS X 10.9.5.
+
 ## Install XCode and Command Line Tools
 Also, you need XCode for its command line tools. To install XCode, you have to install it from the Mac App Store. Or you can download it from [Apple Developer](https://developer.apple.com/).
 
@@ -56,7 +58,7 @@ First, you have to download the Bass library for Mac OS X from [un4seen](http://
 Copy `libbass.dylib` to `/usr/local/lib`. Copy `bass.h` to `/usr/local/include`. However, you don't actually need to copy `bass.h`, because µ's source code has already contained the `bass.h`.
 
 ## Compile Mu
-(Under construction)
+Launch Qt Creator, open the `mu.pro` file at the root of the source code. Simply compile 
 
 # Linux
 (Under construction)
