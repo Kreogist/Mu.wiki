@@ -1,4 +1,4 @@
-To compile `mu`, it is quite different under different operating system. This documentation records the way to compile `mu` on [Windows](), [Mac OS X]() and [Linux]().
+To compile `mu`, it is quite different under different operating system. This documentation records the way to compile `mu` on [Windows](https://github.com/Kreogist/Mu/wiki/Compile-&-Build#windows), [Mac OS X](https://github.com/Kreogist/Mu/wiki/Compile-&-Build#mac-os-x) and [Linux](https://github.com/Kreogist/Mu/wiki/Compile-&-Build#linux).
 
 # Windows
 ## Install Qt 5
