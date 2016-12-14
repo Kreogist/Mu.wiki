@@ -51,7 +51,9 @@ Homebrew will install FFMpeg or update FFMpeg if you installed it before. We sug
 You may got `curl: (60) SSL certificate problem: Invalid certificate chain` error when you executing the FFMpeg installation (Test on Dec 13th, 2016). You have to use Safari to access `https://ffmpeg.org`. Safari will pop up a dialog whose title is `Safari can't verify the identity of the website "ffmpeg.org"`. Click `Show Certificate`, and tick `Always trust`, then 'Continue'. And this problem should be solved. For graphics tutorial, check the section in [FAQ](https://github.com/Kreogist/Mu/wiki/Frequently-Asked-Questions).
 
 ## Install Bass
-(Under Construction)
+First, you have to download the Bass library for Mac OS X from [un4seen](http://www.un4seen.com/bass.html). It is a zip file named as `bass24-osx.zip`. Decompress the file. In the new directory, you can find `libbass.dylib` and `bass.h`. 
+
+Copy `libbass.dylib` to `/usr/local/lib`. Copy `bass.h` to `/usr/local/include`. However, you don't actually need to copy `bass.h`, because µ's source code has already contained the `bass.h`.
 
 ## Compile Mu
 (Under construction)
