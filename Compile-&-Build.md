@@ -1,4 +1,4 @@
-To compile `mu`, it is quite different under different operating system.
+To compile `mu`, it is quite different under different operating system. This documentation records the way to compile `mu` on [Windows](), [Mac OS X]() and [Linux]().
 
 # Windows
 ## Install Qt 5
