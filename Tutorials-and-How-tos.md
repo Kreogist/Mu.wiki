@@ -8,7 +8,7 @@ Everyone is welcome to add links to tutorials, HOWTOs, cheat sheets, etc that ma
 2. Accessing the sources, you have to use `git` to access the source code. There're two `git` repositories currently.
     * [Github](https://github.com/Kreogist/Mu)
     * [Git@OSC](http://git.oschina.net/Miyanaga/Mu)
-3. [Compile & Building μ](https://github.com/Kreogist/Mu/wiki/Compile-&-Build)
+3. [Compile μ](https://github.com/Kreogist/Mu/wiki/Compile-&-Build)
 4. Debugging μ
 5. Formatting code for μ
 6. Submitting patches
