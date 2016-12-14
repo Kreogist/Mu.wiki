@@ -10,8 +10,8 @@ Everyone is welcome to add links to tutorials, HOWTOs, cheat sheets, etc that ma
     * [Git@OSC](http://git.oschina.net/Miyanaga/Mu)
 3. [Compile μ](https://github.com/Kreogist/Mu/wiki/Compile-&-Build)
 4. Debugging μ
-5. Formatting code for μ
-6. Submitting patches
+5. Formatting code for μ - Follow the [Coding Style](https://github.com/Kreogist/Mu/wiki/Coding-style) documentation to correct the coding style.
+6. Submitting patches - Use pull request to send the patches.
 7. Committing patches
 
 # Tutorials, HOWTOs
