@@ -60,7 +60,7 @@ Copy `libbass.dylib` to `/usr/local/lib`. Copy `bass.h` to `/usr/local/include`.
 ## Compile Mu
 Launch Qt Creator, open the `mu.pro` file at the root of the source code. Click 'Build', and then 'Run qmake'. After it done, click 'Build', and then 'Build All' or 'Rebuild All'.
 
-To use multi-process compiling, please check the section in FAQ.
+To use multi-process compiling, please check the section in [FAQ]().
 
 # Linux
 (Under construction)
