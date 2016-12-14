@@ -15,3 +15,5 @@ Everyone is welcome to add links to tutorials, HOWTOs, cheat sheets, etc that ma
 7. Committing patches
 
 # Tutorials, HOWTOs
+
+* [Build](https://github.com/Kreogist/Mu/wiki/Build) - How to make µ run normally to debug and testing.
