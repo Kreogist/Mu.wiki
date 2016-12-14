@@ -22,4 +22,4 @@ This section will provide some information about the music parser in μ.
 Here are some documents may help you to imporve the coding quailty or may be useful for you to understand the structure of μ.
 
 1. [Coding style](https://github.com/Kreogist/Mu/wiki/Coding-style)
-2. [FAQ]()
+2. [FAQ](https://github.com/Kreogist/Mu/wiki/Frequently-Asked-Questions)
