@@ -60,7 +60,7 @@ Copy `libbass.dylib` to `/usr/local/lib`. Copy `bass.h` to `/usr/local/include`.
 ## Compile Mu
 Launch Qt Creator, open the `mu.pro` file at the root of the source code. Click 'Build', and then 'Run qmake'. After it done, click 'Build', and then 'Build All' or 'Rebuild All'.
 
-To use multi-process compiling, please check the section in [FAQ]().
+We suggest you to use multi-process compiling for shorten the compiling time. To use multi-process compiling, please check the section in [FAQ](https://github.com/Kreogist/Mu/wiki/Frequently-Asked-Questions#how-to-use-multi-process-compiling).
 
 # Linux
 (Under construction)
