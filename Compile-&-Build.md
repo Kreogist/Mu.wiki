@@ -58,7 +58,9 @@ First, you have to download the Bass library for Mac OS X from [un4seen](http://
 Copy `libbass.dylib` to `/usr/local/lib`. Copy `bass.h` to `/usr/local/include`. However, you don't actually need to copy `bass.h`, because µ's source code has already contained the `bass.h`.
 
 ## Compile Mu
-Launch Qt Creator, open the `mu.pro` file at the root of the source code. Simply compile 
+Launch Qt Creator, open the `mu.pro` file at the root of the source code. Click 'Build', and then 'Run qmake'. After it done, click 'Build', and then 'Build All' or 'Rebuild All'.
+
+To use multi-process compiling, please check the section in FAQ.
 
 # Linux
 (Under construction)
