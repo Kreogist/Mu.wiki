@@ -6,9 +6,9 @@ Everyone is welcome to add links to tutorials, HOWTOs, cheat sheets, etc that ma
 
 1. All the bugs can be submitted online in Github issues, or send an E-mail to <kreogistdevteam@126.com>. Usually the team will reply in 3-5 days. If they don't, insist. If there is still no reply, or you want to make a direct contribution to μ, **you can continue with the next steps**.
 2. Accessing the sources, you have to use `git` to access the source code. There're two `git` repositories currently.
-    * (Github)[https://github.com/Kreogist/Mu]
-    * (Git@OSC)[http://git.oschina.net/Miyanaga/Mu]
-3. Compile & Building μ
+    * [Github](https://github.com/Kreogist/Mu)
+    * [Git@OSC](http://git.oschina.net/Miyanaga/Mu)
+3. [Compile & Building μ](https://github.com/Kreogist/Mu/wiki/Compile-&-Build)
 4. Debugging μ
 5. Formatting code for μ
 6. Submitting patches
