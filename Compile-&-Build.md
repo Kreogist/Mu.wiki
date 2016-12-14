@@ -48,7 +48,7 @@ Or you can use Homebrew to install the FFMpeg library. Launch the terminal and e
 
 Homebrew will install FFMpeg or update FFMpeg if you installed it before. We suggest you to use the latest version of FFMpeg library.
 
-You may got `curl: (60) SSL certificate problem: Invalid certificate chain` error when you executing the FFMpeg installation (Test on Dec 13th, 2016). You have to use Safari to access `https://ffmpeg.org`. Safari will pop up a dialog whose title is `Safari can't verify the identity of the website "ffmpeg.org"`. Click `Show Certificate`, and tick `Always trust`, then 'Continue'. And this problem should be solved. (This solution comes from [StackOverflow](http://stackoverflow.com/questions/18964175/how-to-fix-curl-60-ssl-certificate-invalid-certificate-chain))
+You may got `curl: (60) SSL certificate problem: Invalid certificate chain` error when you executing the FFMpeg installation (Test on Dec 13th, 2016). You have to use Safari to access `https://ffmpeg.org`. Safari will pop up a dialog whose title is `Safari can't verify the identity of the website "ffmpeg.org"`. Click `Show Certificate`, and tick `Always trust`, then 'Continue'. And this problem should be solved. For graphics tutorial, check the section in [FAQ](https://github.com/Kreogist/Mu/wiki/Frequently-Asked-Questions).
 
 ## Install Bass
 (Under Construction)
