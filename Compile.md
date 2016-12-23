@@ -63,4 +63,60 @@ Launch Qt Creator, open the `mu.pro` file at the root of the source code. Click 
 We suggest you to use multi-process compiling for shorten the compiling time. To use multi-process compiling, please check the section in [FAQ](https://github.com/Kreogist/Mu/wiki/Frequently-Asked-Questions#how-to-use-multi-process-compiling).
 
 # Linux
-(Under construction)
+We have translated compile tutorial on our website:
+
+* 简体中文: http://kreogist.github.io/Mu/cn/developers/index.html#CompileHowTo
+* 繁體中文: http://kreogist.github.io/Mu/hk/developers/index.html#CompileHowTo
+* English: http://kreogist.github.io/Mu/en/developers/index.html#CompileHowTo
+
+This document will take Linux distribution based on Debian for instance, Linux with other package management application could use this as an instruction.
+
+The following steps needs administrator privileges to install the dependence (sudo), you may need to input your adminitrator password.
+
+## Install GCC
+First, you have to install `GCC 4.8` or later for compiling. You can install all the essential staffs by:
+
+    sudo apt-get install build-essential
+
+## Install Dependencies
+μ is dependent on `Qt 5.3` or later, partial `FFMpeg 1.0` or later and `GStreamer 1.0` or later under Linux. It's simple to install those three dependences with the following command:
+
+    sudo apt-get install qt5-default libgstreamer1.0-dev libavformat-dev libavutil-dev
+
+Now, all the essential dependences of μ is ready.
+
+## Install Qt Creator
+We suggest you to compile μ with `Qt Creator`. It's convienient to change the source code of μ. If you don't want to install Qt Creator, you can compile Mu with pure commands and view section **Compile via Terminal** below. You can install `Qt Creator` by the following command:
+
+    sudo apt-get install qtcreator
+
+## Install GStreamer Plugins
+We also recommend you to install the plugins of `GStreamer 1.0` to get the supports of variant audio formats. To install those plugins, please execute the following command:
+
+    sudo apt-get install gstreamer1.0-plugins-bad gstreamer1.0-plugins-ugly gstreamer1.0-plugins-libav
+
+## Compile via Qt Creator
+You can compile via `Qt Creator` or terminal. We suggest you to compile via `Qt Creator`.
+
+First, open the `mu.pro` file under the source code directory in `Qt Creator`.
+
+For the first time you open the `mu.pro`file, you have to click Configure Project button to enter the edit page.
+
+Click the Project button on the left, Choose `Release` in the Edit build configure combo box. Click the Details on the right of the step `Make`.
+
+According to your CPU logical threads number, Fill the `Make arguments` with `-jx`, `x` is your CPU logical threads number. e.g., if you are using a dual core, quad threads CPU, you have to fill `-j4`.
+
+Click the Rebuild All item in the Build menu to start compile.
+
+## Compile via Terminal
+First, you have to create a new folder(we will call it build folder) out side the source code folder. Launch the terminal and switch to the build folder. Then use `qmake`to generate `Makefile`.
+
+    qmake (path to mu.pro)
+
+The `mu.pro`file is at the root of source code folder.
+
+After the previous command finishs, you can use `make`command to compile. We suggest you to enable multithread compiling, i.e. argument `-j`. We suggest you to set the threads number to be the same as your logical threads number. e.g. if you are using a dual core quad threads CPU, you can execute:
+
+    make -j4
+
+When `make`finished, it will generate a `bin`folder, there's the compiled binary `mu`.
