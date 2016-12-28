@@ -86,7 +86,7 @@ First, you have to install `GCC 4.8` or later for compiling. You can install all
 Now, all the essential dependences of μ is ready.
 
 ## Install Qt Creator
-We suggest you to compile μ with `Qt Creator`. It's convienient to change the source code of μ. If you don't want to install Qt Creator, you can compile Mu with pure commands and view section **Compile via Terminal** below. You can install `Qt Creator` by the following command:
+We suggest you to compile μ with `Qt Creator`. It's convienient to change the source code of μ. If you don't want to install Qt Creator, you can compile Mu with pure commands and view section [Compile via Terminal](https://github.com/Kreogist/Mu/wiki/Compile#compile-via-terminal) below. You can install `Qt Creator` by the following command:
 
     sudo apt-get install qtcreator
 
