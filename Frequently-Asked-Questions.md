@@ -10,7 +10,7 @@ For LLVM on Mac OS X or GCC on Windows and Linux, to enable multiple process com
 ## How to fixed `curl: (60) SSL certificate: Invalid certificate chain` error when installing FFMpeg?
 This error is caused by the SSL certification of `ffmpeg.org`. On Mac OS X, to make it trust the certification, you need to access it with Safari.
 
-This is an answer copied from [StackOverflow](http://stackoverflow.com/questions/18964175/how-to-fix-curl-60-ssl-certificate-invalid-certificate-chain) by Lewis Buckley to solve to SSL certificate chain problem for another website:
+This is an answer copied from [StackOverflow](http://stackoverflow.com/questions/18964175/how-to-fix-curl-60-ssl-certificate-invalid-certificate-chain) by Lewis Buckley to solve to SSL certificate chain problem for another website below, what you need to do is to change the url `https://registry.npmjs.org` to `https://ffmpeg.org`:
 
 Using the Safari browser (not Chrome, Firefox or Opera) on Mac OS X 10.9 (Mavericks) visit https://registry.npmjs.org
 
