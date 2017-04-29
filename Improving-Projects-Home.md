@@ -16,7 +16,7 @@ The following language will be default supported by official (All the following 
 
  µ already has the translation file of the following languages, but they need to be updated:
 
-  * Japanese - 日本語
+  * [Japanese - 日本語](Japanese.ts)
 
  If you are the native speaker of the following language or you are pretty good at the following language, you are welcome to send us the translation file.
 
