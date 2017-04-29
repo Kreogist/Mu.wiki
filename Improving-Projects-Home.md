@@ -14,12 +14,12 @@ Kreogist µ is now still at the beginning stage. We wants to make the µ to be t
 
   * Japanese - 日本語
 
- If you are the native speaker of the following language or you are pretty good at the following language, you are welcome to send us the translation file.
+ If you are the native speaker of the following language or you are pretty good at the following language, you are welcome to send us the translation file. (Ordered by the alphabet order of English name of the language)
 
-  * French - Français
-  * Russian - Русский
-  * German - Deutsch
   * Dutch - Nederlands
-  * Spanish - Español
+  * French - Français
+  * German - Deutsch
   * Italian - Italiano
   * Korean - 한국어
+  * Russian - Русский
+  * Spanish - Español
