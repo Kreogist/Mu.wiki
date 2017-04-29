@@ -28,4 +28,4 @@ The following language will be default supported by official (All the following 
   * Russian - Русский
   * Spanish - Español
 
-If your language is not appears in any of the above lists, please contact us via [kreogistdevteam@126.com](mailto:kreogistdevteam@126.com) to let us know.
+If your native language is not appeared in any of the above lists, please contact us via [kreogistdevteam@126.com](mailto:kreogistdevteam@126.com) to let us know.
