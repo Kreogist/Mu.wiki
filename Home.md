@@ -30,5 +30,5 @@ This page contains information about the μ.
 
 [μ developer blogs]()
 
-[Links](Link.md)
+[Links](https://github.com/Kreogist/Mu/wiki/Link)
 
