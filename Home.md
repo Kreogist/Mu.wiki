@@ -20,7 +20,7 @@ This page contains information about the μ.
 
 ## Improving μ
 
-[Improvement Projects Home]()
+[Improvement Projects Home](https://github.com/Kreogist/Mu/wiki/Improving-Projects-Home)
 
 ## Miscellaneous
 
