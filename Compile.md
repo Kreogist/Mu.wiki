@@ -58,7 +58,7 @@ First, you have to download the Bass library for Mac OS X from [un4seen](http://
 Copy `libbass.dylib` to `/usr/local/lib`. Copy `bass.h` to `/usr/local/include`. However, you don't actually need to copy `bass.h`, because µ's source code has already contained the `bass.h`.
 
 ## Compile Mu
-Launch Qt Creator, open the `mu.pro` file at the root of the source code. Click 'Run qmake'. After it done, click 'Build', and then 'Build All' or 'Rebuild All'.
+Launch Qt Creator, open the `mu.pro` file at the root of the source code. Click 'Run qmake'. After it done, click 'Build All' or 'Rebuild All'.
 
 We suggest you to use multi-process compiling for shorten the compiling time. To use multi-process compiling, please check the section in [FAQ](https://github.com/Kreogist/Mu/wiki/Frequently-Asked-Questions#how-to-use-multi-process-compiling).
 
