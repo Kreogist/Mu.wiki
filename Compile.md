@@ -53,9 +53,44 @@ Homebrew will install FFMpeg or update FFMpeg if you installed it before. We sug
 You may got `curl: (60) SSL certificate problem: Invalid certificate chain` error when you executing the FFMpeg installation (Test on Dec 13th, 2016). You have to use Safari to access `https://ffmpeg.org`. Safari will pop up a dialog whose title is `Safari can't verify the identity of the website "ffmpeg.org"`. Click `Show Certificate`, and tick `Always trust`, then 'Continue'. And this problem should be solved. For graphics tutorial, check the section in [FAQ](https://github.com/Kreogist/Mu/wiki/Frequently-Asked-Questions).
 
 ## Install Bass
-First, you have to download the Bass library for Mac OS X from [un4seen](http://www.un4seen.com/bass.html). It is a zip file named as `bass24-osx.zip`. Decompress the file. In the new directory, you can find `libbass.dylib` and `bass.h`. 
+First, you have to download the Bass library for Windows from [un4seen](http://www.un4seen.com/bass.html). It is a zip file named as `bass24.zip`. Then, decompress the file.
 
-Copy `libbass.dylib` to `/usr/local/lib`. Copy `bass.h` to `/usr/local/include`. However, you don't actually need to copy `bass.h`, because µ's source code has already contained the `bass.h`.
+Suppose the installation directory of Qt is at `D:\Qt5.8.0`, the directory should has the following sub-directories or files:
+
+    5.8 (Which is the version of the Qt)
+    dist
+    Docs
+    Examples
+    Licenses
+    Tools
+    vcredist
+    components.xml
+    installationLog.txt
+    MaintenanceTool.dat
+    MaintenanceTool.exe
+    MaintenanceTool.ini
+    network.xml
+
+The content might be changed for different versions, but mainly it should has the same framework. Open the `5.8` (the version of the Qt) folder, it should have only one directory which is the name of the compiler. For example, `mingw53_32`. Open the directory, you can find the following sub-directories or files:
+
+    bin
+    doc
+    include
+    lib
+    mkspecs
+    phrasebooks
+    plugins
+    qml
+    translations
+    .tag
+
+The same, for different versions it might be different, but it should have `bin`, `include` and `lib`. The path of this folder should be `D:\Qt5.8.0\5.8\mingw53_32\`. This will be the example folder, you have to replace the folder to the actual place you installed the Qt.
+
+Notice: the version of compiler is different from the version of your operating system. You can use 32-bit compiler under 64-bit operating system. e.g. running 32-bit MinGW under 64-bit Windows 7. So, all the following 32-bit and 64-bit is talking about the version of *compiler*, but not the operating system.
+
+For 32-bit compiler, you can find `bass.dll` in the new directory. For 64-bit compiler, you can find `bass.dll` in the `x64` directory in the new directory. This is the dynamic linked library version bass. Copy the correct version of `bass.dll` to `D:\Qt5.8.0\5.8\mingw53_32\bin`.
+
+Open the `c` folder in the decompressed directory of `bass.zip`, you should find `bass.h`. Copy `bass.h` to `D:\Qt5.8.0\5.8\mingw53_32\include`. If you are using the 32-bit version compiler, copy the `bass.lib` in the same directory of `bass.h` to `D:\Qt5.8.0\5.8\mingw53_32\lib`. If you are using a 64-bit version compiler, copy the `bass.lib` in the `x64` folder under the `bass.h` directory to `D:\Qt5.8.0\5.8\mingw53_32\lib`.
 
 ## Compile Mu
 Launch Qt Creator, open the `mu.pro` file at the root of the source code. Click 'Run qmake'. After it done, click 'Build All' or 'Rebuild All'.
