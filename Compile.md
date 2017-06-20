@@ -9,10 +9,9 @@ With the default configuration, it needs `FFMpeg` library for media file analysi
 
 In the official `mu` releases, we are using the binary compiled version from Zeranoe. You need the 'Shared' and 'Dev' version of FFMpeg for the correct version of your compiler. If you are using MinGW version Qt release, you need to choose 32-bit version. If you are using MSVC version Qt release, you will need the 64-bit version.
 
-After download those files, you need to ensure that Qt could find those library. Extract the 'Dev' and 'Shared' zipped files to a single folder. At that folder, it should contains directories like 'bin' and 'include'. One way to ensure that Qt could find the files is to copy all these folders to the Qt's directory. Suppose you installed Qt 5.7 MinGW version at `D:\Qt\`, then copy all these directories ('bin', 'include', etc.) to `D:\Qt\5.7\MinGW\`. At that folder, you should see 'bin' and 'include' directories as well. After this operation, all the FFMpeg files should be found by Qt.
+Notice: the version of compiler is different from the version of your operating system. You can use 32-bit compiler under 64-bit operating system. e.g. running 32-bit MinGW under 64-bit Windows 7. So, all the following 32-bit and 64-bit is talking about the version of *compiler*, but not the operating system.
 
-## Install Bass library
-First, you have to download the Bass library for Windows from [un4seen](http://www.un4seen.com/bass.html). It is a zip file named as `bass24.zip`. Then, decompress the file.
+After download those files, you need to ensure that Qt could find those library. Extract the 'Dev' and 'Shared' zipped files to a single folder. At that folder, it should contains directories like 'bin' and 'include'. One way to ensure that Qt could find the files is to copy all these folders to the Qt's directory. 
 
 Suppose the installation directory of Qt is at `D:\Qt5.8.0`, the directory should has the following sub-directories or files:
 
@@ -43,16 +42,21 @@ The content might be changed for different versions, but mainly it should has th
     translations
     .tag
 
-The same, for different versions it might be different, but it should have `bin`, `include` and `lib`. The path of this folder should be `D:\Qt5.8.0\5.8\mingw53_32\`. This will be the example folder, you have to replace the folder to the actual place you installed the Qt.
+The same, for different versions it might be different, but it should have `bin`, `include` and `lib`. The path of this folder should be `D:\Qt5.8.0\5.8\mingw53_32\`. In the following of this tutorial, this path will be used as the example path. You have to replace the folder to the actual place you installed the Qt.
 
-Notice: the version of compiler is different from the version of your operating system. You can use 32-bit compiler under 64-bit operating system. e.g. running 32-bit MinGW under 64-bit Windows 7. So, all the following 32-bit and 64-bit is talking about the version of *compiler*, but not the operating system.
+Copy all these directories ('bin', 'include', etc.) to `D:\Qt5.8.0\5.8\mingw53_32\`. After this operation, all the FFMpeg files should be found by Qt.
+
+## Install Bass library
+First, you have to download the Bass library for Windows from [un4seen](http://www.un4seen.com/bass.html). It is a zip file named as `bass24.zip`. Then, decompress the file.
 
 For 32-bit compiler, you can find `bass.dll` in the new directory. For 64-bit compiler, you can find `bass.dll` in the `x64` directory in the new directory. This is the dynamic linked library version bass. Copy the correct version of `bass.dll` to `D:\Qt5.8.0\5.8\mingw53_32\bin`.
 
 Open the `c` folder in the decompressed directory of `bass.zip`, you should find `bass.h`. Copy `bass.h` to `D:\Qt5.8.0\5.8\mingw53_32\include`. If you are using the 32-bit version compiler, copy the `bass.lib` in the same directory of `bass.h` to `D:\Qt5.8.0\5.8\mingw53_32\lib`. If you are using a 64-bit version compiler, copy the `bass.lib` in the `x64` folder under the `bass.h` directory to `D:\Qt5.8.0\5.8\mingw53_32\lib`.
 
 ## Compile Mu
-(Under construction)
+Launch Qt Creator, open the `mu.pro` file at the root of the source code. Click 'Run qmake'. After it done, click 'Build All' or 'Rebuild All'.
+
+We suggest you to use multi-process compiling for shorten the compiling time. To use multi-process compiling, please check the section in [FAQ](https://github.com/Kreogist/Mu/wiki/Frequently-Asked-Questions#how-to-use-multi-process-compiling).
 
 # Mac OS X
 With the default configuration, it needs `FFMpeg` library for media file analysis and `bass` for playing. You can compile FFMpeg from the source code. To get FFMpeg source code (GPLv3 License version), you can get it from its [homepage](http://ffmpeg.org). However, we suggest you to use home brew to manage all these libraries.
