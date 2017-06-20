@@ -47,6 +47,8 @@ The same, for different versions it might be different, but it should have `bin`
 Copy all these directories ('bin', 'include', etc.) to `D:\Qt5.8.0\5.8\mingw53_32\`. After this operation, all the FFMpeg files should be found by Qt.
 
 ## Install Bass library
+For a simple notice, path `D:\Qt5.8.0\5.8\mingw53_32\` will be used as the example path in this chapter. In the folder, it should have folder `bin`, `include` and `lib`. You have to replace the folder to the actual place you installed the Qt.
+
 First, you have to download the Bass library for Windows from [un4seen](http://www.un4seen.com/bass.html). It is a zip file named as `bass24.zip`. Then, decompress the file.
 
 For 32-bit compiler, you can find `bass.dll` in the new directory. For 64-bit compiler, you can find `bass.dll` in the `x64` directory in the new directory. This is the dynamic linked library version bass. Copy the correct version of `bass.dll` to `D:\Qt5.8.0\5.8\mingw53_32\bin`.
