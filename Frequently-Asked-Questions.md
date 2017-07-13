@@ -16,11 +16,15 @@ This creates a problem when you link against your system libJPEG (which is prefe
       Expected in: /usr/local/lib//libJPEG.dylib
      in /System/Library/Frameworks/ImageIO.framework/Versions/A/ImageIO
 
+This explanation is basically from [StackOverflow](https://stackoverflow.com/questions/17643509/conflict-between-dynamic-linking-priority-in-osx) by kamjagin.
 A hack way to solve this problem is to create a symbol link. The command is:
 
-    sudo ln -sf /System/Library/Frameworks/ApplicationServices.framework/Versions/A/Frameworks/ImageIO.framework/Versions/A/Resources/libPng.dylib /usr/local/lib/libpng.dylib
+    sudo ln -sf /System/Library/Frameworks/ApplicationServices.framework/Versions/A/Frameworks/ImageIO.framework/Versions/A/Resources/libJPEG.dylib /usr/local/lib/libJPEG.dylib
 
-This answer is basically from [StackOverflow](https://stackoverflow.com/questions/17643509/conflict-between-dynamic-linking-priority-in-osx) by kamjagin.
+The `libJPEG.dylib`, `libTIFF.dylib` and `libPng.dylib` will all facing this problem. For `libPng.dylib` and `libTIFF.dylib`, the following commands will create their symbol links:
+
+    sudo ln -sf /System/Library/Frameworks/ApplicationServices.framework/Versions/A/Frameworks/ImageIO.framework/Versions/A/Resources/libPng.dylib /usr/local/lib/libpng.dylib
+    sudo ln -sf /System/Library/Frameworks/ApplicationServices.framework/Versions/A/Frameworks/ImageIO.framework/Versions/A/Resources/libTIFF.dylib /usr/local/lib/libTIFF.dylib
 
 # HomeBrew
 ## How to fix `curl: (60) SSL certificate: Invalid certificate chain` error when installing FFMpeg?
