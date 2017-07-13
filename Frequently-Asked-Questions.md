@@ -18,6 +18,8 @@ This creates a problem when you link against your system libJPEG (which is prefe
 
 A hack way to solve this problem is to create a symbol link. The command is:
 
+    sudo ln -sf /System/Library/Frameworks/ApplicationServices.framework/Versions/A/Frameworks/ImageIO.framework/Versions/A/Resources/libPng.dylib /usr/local/lib/libpng.dylib
+
 This answer is basically from [StackOverflow](https://stackoverflow.com/questions/17643509/conflict-between-dynamic-linking-priority-in-osx) by kamjagin.
 
 # HomeBrew
