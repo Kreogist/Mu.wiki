@@ -124,7 +124,7 @@ First, you have to install `GCC 4.8` or later for compiling. You can install all
 ## Install Dependencies
 μ is dependent on `Qt 5.3` or later, partial `FFMpeg 1.0` or later and `GStreamer 1.0` or later under Linux. It's simple to install those three dependences with the following command:
 
-    sudo apt-get install qt5-default libgstreamer1.0-dev libavformat-dev libavutil-dev
+    sudo apt-get install qt5-default libmpv-dev libavformat-dev libavutil-dev
 
 Now, all the essential dependences of μ is ready.
 
@@ -132,11 +132,6 @@ Now, all the essential dependences of μ is ready.
 We suggest you to compile μ with `Qt Creator`. It's convienient to change the source code of μ. If you don't want to install Qt Creator, you can compile Mu with pure commands and view section [Compile via Terminal](https://github.com/Kreogist/Mu/wiki/Compile#compile-via-terminal) below. You can install `Qt Creator` by the following command:
 
     sudo apt-get install qtcreator
-
-## Install GStreamer Plugins
-We also recommend you to install the plugins of `GStreamer 1.0` to get the supports of variant audio formats. To install those plugins, please execute the following command:
-
-    sudo apt-get install gstreamer1.0-plugins-bad gstreamer1.0-plugins-ugly gstreamer1.0-plugins-libav
 
 ## Compile via Qt Creator
 You can compile via `Qt Creator` or terminal. We suggest you to compile via `Qt Creator`.
