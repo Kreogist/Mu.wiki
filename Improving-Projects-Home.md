@@ -19,6 +19,7 @@ The following language will be default supported by official (All the following 
  µ already has the translation file of the following languages, but they need to be updated:
 
   * [Japanese - 日本語](Japanese.ts)
+  * [Russian - Русский](Russian.ts)
 
  If you are the native speaker of the following language or you are pretty good at the following language, you are welcome to send us the translation file to [kreogistdevteam@126.com](mailto:kreogistdevteam@126.com).
 
@@ -27,7 +28,6 @@ The following language will be default supported by official (All the following 
   * [German - Deutsch](German.ts)
   * [Italian - Italiano](Italian.ts)
   * [Korean - 한국어](Korean.ts)
-  * [Russian - Русский](Russian.ts)
   * [Spanish - Español](Spanish.ts)
   * [Turkish - Türkçe](Turkish.ts)
 
